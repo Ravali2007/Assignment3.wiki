@@ -20,6 +20,8 @@ After logging in,the home page is viewed.This page contains the barcode scanner 
 
 ![home](https://github.com/Ravali2007/Assignment3/blob/master/Documentation/home.png)
 
+**MASHUP**
+
 4.** Zip Code Teller**:
 
 This is done using ALCHEMY API(Text to speech)
