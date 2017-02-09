@@ -1,4 +1,18 @@
                                              **ASSIGNMENT 3**
+                             
+                                              **MOCKUPS**
+
+**Login:**
+
+![loginr](https://github.com/Ravali2007/Assignment3/blob/master/Documentation/Loginr.PNG)
+
+**ZipCode teller**
+
+![ZP](https://github.com/Ravali2007/Assignment3/blob/master/Documentation/ZPR.PNG)
+
+**Barcode scanner**
+
+![BR](https://github.com/Ravali2007/Assignment3/blob/master/Documentation/BRR.PNG)
 
 1.**LOGIN PAGE:**
  
